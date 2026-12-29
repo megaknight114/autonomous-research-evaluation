@@ -23,7 +23,7 @@ The initial system used [SmolVLA](https://huggingface.co/lerobot/smolvla_libero)
 
 [Protocol](protocol.md) · [Submissions](checkpoints.csv) · [Task scores](tasks.csv) · [Episode outcomes](episodes.csv) · [Evaluation code](evaluator/) · [Final policy](policy-source/policy.py)
 
-The adapted third-party policy retains its [MIT license](policy-source/LICENSE). Weights, simulator assets, research transcripts and machine-specific launch scripts are excluded. The policy client uses configurable account identifiers in this copy. Evaluation code documents the original trial and requires an independently provisioned environment. The episode table omits wall-clock times.
+The adapted third-party policy retains its [MIT license](policy-source/LICENSE). Weights, simulator assets, research transcripts and machine-specific launch scripts are excluded. The policy client uses configurable account identifiers in this copy. It executes submitted Python code. Review submissions and run them in an isolated environment without credentials. The client alone provides no sandbox. Evaluation code documents the original trial and requires an independently provisioned environment. The episode table omits wall-clock times.
 
 ## Check the archive
 
